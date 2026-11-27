@@ -107,7 +107,7 @@ export const skills = {
       basic: true,
       items: [
         "MySQL Workbench",
-        "SQL SELECT Queries",
+        "DML Queries (SELECT, INSERT, UPDATE, DELETE)",
         "JOIN",
         "WHERE",
         "GROUP BY",
