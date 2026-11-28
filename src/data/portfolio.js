@@ -221,7 +221,7 @@ export const projects = [
   {
     title: "UI Automation Framework",
     category: "Automation Testing",
-    tech: ["Playwright", "JavaScript", "Node.js", "POM", "Git", "GitHub"],
+    tech: ["Playwright", "JavaScript", "POM", "Git", "GitHub"],
     description:
       "Developed automated end-to-end test scenarios for SaaS web applications using Playwright with JavaScript.",
     activities: [
