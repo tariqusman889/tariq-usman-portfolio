@@ -154,7 +154,7 @@ export const experience = [
   {
     role: "Junior SQA Engineer",
     company: "Cross Media Sol",
-    duration: "25 April 2026 – Present",
+    duration: "4 july 2026 – Present",
     current: true,
     points: [
       "Perform manual testing of SaaS web applications.",
@@ -172,7 +172,7 @@ export const experience = [
   {
     role: "SQA Intern",
     company: "Mobit Solutions",
-    duration: "15 September 2025 – 20 March 2026",
+    duration: "December 2025 - june 2026",
     current: false,
     points: [
       "Analysed software requirements.",
@@ -183,6 +183,21 @@ export const experience = [
       "Performed API testing using Postman.",
       "Identified, reported and verified software defects.",
       "Managed defects through the defect life cycle.",
+    ],
+  },
+  {
+    role: "SQA Internship",
+    company: "NesterSky Complex (Official)",
+    duration: "September 2025 – November 2025",
+    current: false,
+    points: [
+      "Assisted in designing and executing test cases and test scenarios based on requirements.",
+      "Performed smoke and sanity testing to verify application stability.",
+      "Conducted regression and UI testing to ensure existing features were not impacted.",
+      "Identified, documented and tracked bugs using Jira and collaborated with developers for resolution.",
+      "Developed understanding of software testing concepts and SDLC/STLC.",
+      "Learned test documentation, bug reporting and defect lifecycle.",
+      "Observed Agile/Scrum methodology and contributed to sprint-based testing activities.",
     ],
   },
 ];
