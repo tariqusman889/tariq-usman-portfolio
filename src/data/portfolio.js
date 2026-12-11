@@ -186,7 +186,7 @@ export const experience = [
     ],
   },
   {
-    role: "SQA Internship",
+    role: "SQA Intern",
     company: "NesterSky Complex (Official)",
     duration: "September 2025 – November 2025",
     current: false,
