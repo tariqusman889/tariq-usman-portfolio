@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Mail, Download, ArrowUp } from "lucide-react";
+import { Mail, Download, ArrowUp, GitBranch } from "lucide-react";
 import { site } from "../data/portfolio";
 
 const navLinks = ["Home", "About", "Skills", "Experience", "Projects", "Education", "Contact"];
@@ -58,6 +58,15 @@ export default function Footer() {
                 className="p-2 rounded-lg border border-border text-body hover:text-primary hover:border-primary transition-colors"
               >
                 <LinkedinIcon size={18} />
+              </a>
+              <a
+                href={site.links.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+                className="p-2 rounded-lg border border-border text-body hover:text-primary hover:border-primary transition-colors"
+              >
+                <GitBranch size={18} />
               </a>
               <a
                 href={site.links.cv}

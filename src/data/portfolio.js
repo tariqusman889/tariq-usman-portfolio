@@ -23,6 +23,7 @@ export const site = {
   ],
   links: {
     linkedin: "https://www.linkedin.com/in/tariq-usman-qa/",
+    github: "https://github.com/tariqusman889",
     email: "tariqusman889@gmail.com",
     cv: "/Tariq-Usman-SQA-Engineer-CV.pdf",
     phone: "+92 306 5930327",
